@@ -5,6 +5,4 @@ def linear_layer_forward(X: list, W: list, b: list) -> list:
     n, d_in = len(X), len(X[0])
     d_out = len(W[0])
 
-    out = [[sum(X[i][k] * W[k][j] for k in range(d_in)) + b[j] for j in range(d_out)] for i in range(n)]
-    
-    return out
+    return [[sum(X[i][k] * W[k][j] for k in range(d_in)) + b[j] for j in range(d_out)] for i in range(n)]
