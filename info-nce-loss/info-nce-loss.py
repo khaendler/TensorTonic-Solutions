@@ -11,6 +11,6 @@ def info_nce_loss(Z1: list, Z2: list, temperature: float = 0.1) -> float:
     S = S - np.max(S, axis=1, keepdims=True)
 
     denominator = np.log(np.sum(np.exp(S), axis=1))
-    losses = -np.log(np.exp(np.diag(S))) + denominator
+    losses = -np.diag(S) + denominator
 
     return np.mean(losses)
