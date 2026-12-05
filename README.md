@@ -55,6 +55,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Vector Addition | Implement bounds-checked pointwise vector addition in CUDA with one thread per output element. | https://www.tensortonic.com/problems/vector-addition |
 | Vector Subtraction | Implement bounds-checked pointwise vector subtraction in CUDA with one thread per output element. | https://www.tensortonic.com/problems/vector-subtract |
 | Measure How Rollout Errors Compound |  | https://www.tensortonic.com/projects/world-model/world-compounding-error |
+| Plan by Random Shooting |  | https://www.tensortonic.com/projects/world-model/world-random-shooting |
 | Turn Episodes into Training Pairs |  | https://www.tensortonic.com/projects/world-model/world-transition-targets |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/khaendler)
