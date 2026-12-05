@@ -54,6 +54,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Tanh | Implement hyperbolic tangent activation in CUDA with one thread per element, device intrinsic math, and bounds checks. | https://www.tensortonic.com/problems/tanh |
 | Vector Addition | Implement bounds-checked pointwise vector addition in CUDA with one thread per output element. | https://www.tensortonic.com/problems/vector-addition |
 | Vector Subtraction | Implement bounds-checked pointwise vector subtraction in CUDA with one thread per output element. | https://www.tensortonic.com/problems/vector-subtract |
+| One Round of the Cross-Entropy Method |  | https://www.tensortonic.com/projects/world-model/world-cem-update |
 | Measure How Rollout Errors Compound |  | https://www.tensortonic.com/projects/world-model/world-compounding-error |
 | Plan by Random Shooting |  | https://www.tensortonic.com/projects/world-model/world-random-shooting |
 | Turn Episodes into Training Pairs |  | https://www.tensortonic.com/projects/world-model/world-transition-targets |
