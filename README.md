@@ -58,6 +58,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Advance the Agent State |  | https://www.tensortonic.com/projects/react-agent/react-advance-state |
 | Dispatch a Tool Call |  | https://www.tensortonic.com/projects/react-agent/react-dispatch-tool |
 | Parse a ReAct Step |  | https://www.tensortonic.com/projects/react-agent/react-parse-step |
+| Run the ReAct Loop |  | https://www.tensortonic.com/projects/react-agent/react-run-loop |
 | One Round of the Cross-Entropy Method |  | https://www.tensortonic.com/projects/world-model/world-cem-update |
 | Measure How Rollout Errors Compound |  | https://www.tensortonic.com/projects/world-model/world-compounding-error |
 | Plan Cautiously with an Ensemble |  | https://www.tensortonic.com/projects/world-model/world-ensemble-penalty |
