@@ -5,8 +5,7 @@ import triton.language as tl
 
 @triton.jit
 def max_kernel(x_ptr, out_ptr, n, BLOCK_SIZE: tl.constexpr):
-    pid = tl.program_id(0)
-    offset = pid * BLOCK_SIZE + tl.arange(0, BLOCK_SIZE)
+    offset = tl.arange(0, BLOCK_SIZE)
     mask = offset < n
 
     x = tl.load(x_ptr + offset, mask, -float('inf'))
