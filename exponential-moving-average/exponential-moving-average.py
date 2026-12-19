@@ -1,9 +1,19 @@
+import numpy as np
+
 def exponential_moving_average(values: list, alpha: float) -> list:
     """
     Returns the exponential moving average at every position.
     """
-    ema = [values[0]]
-    for t in range(1, len(values)):
-        ema.append(alpha * values[t] + (1 - alpha) * ema[t - 1])
+    x = np.asarray(values)
+
+    if alpha == 1:
+        return x.copy()
         
-    return ema
+    beta = 1 - alpha
+    powers = beta ** np.arange(len(x))
+
+    return powers * (
+        x[0] + alpha * np.cumsum(
+            np.concatenate(([0.0], x[1:] / powers[1:]))
+        )
+    )
