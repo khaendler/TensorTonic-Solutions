@@ -7,7 +7,7 @@ def exponential_moving_average(values: list, alpha: float) -> list:
     x = np.asarray(values)
 
     if alpha == 1:
-        return x.copy()
+        return x
         
     beta = 1 - alpha
     powers = beta ** np.arange(len(x))
