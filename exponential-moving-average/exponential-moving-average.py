@@ -4,7 +4,7 @@ def exponential_moving_average(values: list, alpha: float) -> list:
     """
     Returns the exponential moving average at every position.
     """
-    x = np.asarray(values)
+    x = np.array(values)
 
     if alpha == 1:
         return x
