@@ -12,6 +12,6 @@ def conv2d(image: list, kernel: list, stride: int = 1, padding: int = 0) -> list
 
     padded = np.pad(x, padding, mode='constant')
     windows = sliding_window_view(padded, (KH, KW))
-    y = np.einsum('ijuv,uv->ij', windows[::stride, ::stride], kernel)
+    y = np.einsum('ijuv,uv->ij', windows[::stride, ::stride], kernel, optimize=True)
     
     return y
