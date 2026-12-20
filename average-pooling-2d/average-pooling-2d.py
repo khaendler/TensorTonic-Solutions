@@ -10,6 +10,8 @@ def average_pooling_2d(X: list, pool_size: int) -> list:
     H, W = x.shape
     KH, KW = pool_size, pool_size
 
+    # Remove incomplete windows at the edges
+    x = x[:H // KH * KH, :W // KW * KW]
 
     # Split into pooling windows
     x = x.reshape(H // KH, KH, W // KW, KW)
