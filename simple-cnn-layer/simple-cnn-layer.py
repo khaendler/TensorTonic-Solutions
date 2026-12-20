@@ -1,4 +1,5 @@
 import numpy as np
+from numpy.lib.stride_tricks import sliding_window_view
 
 def conv2d(x: list, W: list, b: list) -> np.ndarray:
     """
@@ -11,15 +12,8 @@ def conv2d(x: list, W: list, b: list) -> np.ndarray:
     N, Cin, H, W = x.shape
     Cout, _, KH, KW = kernel.shape
 
-    H_out = H - KH + 1
-    W_out = W - KW + 1
-
-    y = np.zeros((N, Cout, H_out, W_out), dtype=float)
-
-    for u in range(KH):
-        for v in range(KW):
-            slice = x[:, :, u:u + H_out, v:v + W_out]
-            y += np.einsum('ndij,cd->ncij', slice, kernel[:, :, u, v])
+    window = sliding_window_view(x, (KH, KW), axis=(2, 3))
+    y = np.einsum('ndijuv,cduv->ncij', window, kernel, optimize=True)
 
     y += bias[None, :, None, None]
     
