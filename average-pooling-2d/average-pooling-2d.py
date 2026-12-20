@@ -15,5 +15,4 @@ def average_pooling_2d(X: list, pool_size: int) -> list:
     # Split into pooling windows
     x = x.reshape(H // KH, KH, W // KW, KW)
 
-    # Max over each pooling window
     return x.mean(axis=(1, 3))
