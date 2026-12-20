@@ -6,8 +6,14 @@ def average_pooling_2d(X: list, pool_size: int) -> list:
     Returns non-overlapping average-pooled windows.
     """
     x = np.asarray(X, dtype=float)
+    KH, KW = pool_size, pool_size
     H, W = x.shape
-    
-    windows = sliding_window_view(x, (pool_size, pool_size))
-    out = windows[::pool_size, ::pool_size].mean(axis=(-2, -1))
-    return out
+
+    # Remove incomplete windows at the edges
+    x = x[:H // KH * KH, :W // KW * KW]
+
+    # Split into pooling windows
+    x = x.reshape(H // KH, KH, W // KW, KW)
+
+    # Max over each pooling window
+    return x.mean(axis=(1, 3))
