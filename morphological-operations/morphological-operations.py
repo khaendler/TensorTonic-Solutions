@@ -15,12 +15,12 @@ def morphological_op(image: list, kernel: list, operation: str) -> list:
     padded = np.pad(x, KH // 2)
     windows = sliding_window_view(padded, (KH, KW))
 
-    active = windows[..., kernel == 1]
+    count = np.einsum("ijkl,kl->ij", windows, kernel)
 
     if operation == "erode":
-        return np.all(active == 1, axis=-1).astype(int)
+        return (count == kernel.sum()).astype(int)
 
     elif operation == "dilate":
-        return np.any(active == 1, axis=-1).astype(int)
+        return (count > 0).astype(int)
 
     raise ValueError("Invalid operation")
