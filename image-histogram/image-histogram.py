@@ -7,7 +7,7 @@ def image_histogram(image: list) -> list:
     """
     x = np.asarray(image)
 
-    bin = np.bincount(x.flatten(), minlength=256)
-    indices = np.nonzero(bin)[0]
+    counts = np.bincount(x.ravel(), minlength=256)
+    indices = np.flatnonzero(counts)
     
-    return np.stack([indices, bin[indices]], axis=1)
+    return np.stack([indices, counts[indices]], axis=1)
