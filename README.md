@@ -117,6 +117,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Vector Addition](https://www.tensortonic.com/problems/vector-addition?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement bounds-checked pointwise vector addition in CUDA with one thread per output element. |
 | [Vector Subtraction](https://www.tensortonic.com/problems/vector-subtract?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement bounds-checked pointwise vector subtraction in CUDA with one thread per output element. |
 | [Dispatch Tokens to Experts and Combine](https://www.tensortonic.com/projects/mixture-of-experts/moe-dispatch-combine?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Total versus Active Parameters](https://www.tensortonic.com/projects/mixture-of-experts/moe-parameter-count?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Top-k Routing with Renormalized Gates](https://www.tensortonic.com/projects/mixture-of-experts/moe-top-k-gating?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Advance the Agent State](https://www.tensortonic.com/projects/react-agent/react-advance-state?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Authorize a Tool Call](https://www.tensortonic.com/projects/react-agent/react-authorize-tool?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
