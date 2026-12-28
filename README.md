@@ -116,6 +116,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Vectorized Vector Add](https://www.tensortonic.com/problems/triton-vectorized-load?utm_source=github&utm_medium=community&utm_campaign=solutions) | Practice vectorized loads in Triton by adding contiguous groups of four float32 values and handling an incomplete final tile safely. |
 | [Vector Addition](https://www.tensortonic.com/problems/vector-addition?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement bounds-checked pointwise vector addition in CUDA with one thread per output element. |
 | [Vector Subtraction](https://www.tensortonic.com/problems/vector-subtract?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement bounds-checked pointwise vector subtraction in CUDA with one thread per output element. |
+| [Top-k Routing with Renormalized Gates](https://www.tensortonic.com/projects/mixture-of-experts/moe-top-k-gating?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Advance the Agent State](https://www.tensortonic.com/projects/react-agent/react-advance-state?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Authorize a Tool Call](https://www.tensortonic.com/projects/react-agent/react-authorize-tool?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Dispatch a Tool Call](https://www.tensortonic.com/projects/react-agent/react-dispatch-tool?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
