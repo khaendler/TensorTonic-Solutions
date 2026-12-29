@@ -21,8 +21,4 @@ def assign_with_capacity(indices: torch.Tensor, num_experts: int, capacity_facto
             else:
                 dropped += 1
 
-    return {
-        "keep": keep,
-        "load": load,
-        "dropped": dropped
-    }
+    return {"keep": keep, "load": load, "dropped": dropped}
