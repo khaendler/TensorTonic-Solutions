@@ -7,4 +7,4 @@ def gelu(x: list) -> np.ndarray:
     """
     x = np.asarray(x, dtype=float)
     erf = np.vectorize(math.erf)
-    return 0.5 * x * (1 + erf(x / math.sqrt(2)))
+    return 0.5 * x * (1 + erf(0.70710678 * x))
